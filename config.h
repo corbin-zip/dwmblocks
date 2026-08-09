@@ -9,6 +9,7 @@
 
 static const Block blocks[] = {
     /*Icon*/ /*Command*/ /*Update Interval*/ /*Update Signal*/
+    {"", "sb-claudes", 120, 2},
     {"", "cat /tmp/recordingicon 2>/dev/null", 0, 9},
     {"", "sb-firmware", 18000, 21},
     {"", "sb-pacpackages", 0, 8},
