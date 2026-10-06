@@ -14,6 +14,7 @@ static const Block blocks[] = {
     {"", "sb-firmware", 18000, 21},
     {"", "sb-pacpackages", 0, 8},
     {"", "sb-mailbox", 180, 12},
+    {"", "sb-chat", 5, 19},
     {"", "sb-news", 0, 6},
     {"", "sb-ticker", 180, 27},
     {"", "sb-tasks", 10, 26},
