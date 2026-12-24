@@ -10,6 +10,7 @@
 static const Block blocks[] = {
     /*Icon*/ /*Command*/ /*Update Interval*/ /*Update Signal*/
     {"", "sb-claudes", 120, 2},
+    {"", "sb-autopilot", 60, 15},
     {"", "cat /tmp/recordingicon 2>/dev/null", 0, 9},
     {"", "sb-firmware", 18000, 21},
     {"", "sb-pacpackages", 0, 8},
@@ -28,6 +29,7 @@ static const Block blocks[] = {
     {"", "sb-snd-output", 180, 18},
     {"", "sb-battery", 5, 3},
     {"", "sb-forecast", 18000, 5},
+    {"", "sb-streak", 600, 28},
     {"", "sb-clock", 60, 1},
     {"", "sb-caffeine", 180, 29},
     {"", "sb-dnd", 180, 30},
